@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Training outputs and checkpoints
+outputs/
+*.pt
+*.pth
+*.npz
+training_monitoring_log.csv
+
+# Local pretrained model directory
+longformer-base-4096/
